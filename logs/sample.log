@@ -1,0 +1,6 @@
+Failed login attempt from IP 192.168.1.10
+User admin failed login 5 times
+Possible SQL injection detected on /login endpoint
+Unauthorized access attempt to /admin panel
+Normal traffic request from homepage
+Another failed login attempt from IP 10.0.0.2

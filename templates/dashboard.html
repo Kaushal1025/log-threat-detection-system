@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Threat Detection Dashboard</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Threat Detection Dashboard</h1>
+
+    <table>
+        <tr>
+            <th>Threat Type</th>
+            <th>Severity</th>
+            <th>Log Entry</th>
+        </tr>
+
+        {% for threat in threats %}
+        <tr>
+            <td>{{ threat[0] }}</td>
+            <td>{{ threat[1] }}</td>
+            <td>{{ threat[2] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>
